@@ -7,19 +7,13 @@
 				<xpath>Defs/WorldObjectDef[defName ="Outpost_Restaurant"]/modExtensions/li[@Class="VOEAdditionalOutposts.OutpostExtension_ChooseFloat"]/ResultOptions</xpath>
 				<value>
 					<li>
-						<Thing>VCE_Chirashizushi</Thing>
+						<Thing>VCE_Sushi_Simple</Thing>
 						<AmountsPerSkills>
 							<Cooking>10.2</Cooking>
 						</AmountsPerSkills>
 					</li>
 					<li>
-						<Thing>VCE_Norimaki</Thing>
-						<AmountsPerSkills>
-							<Cooking>10.2</Cooking>
-						</AmountsPerSkills>
-					</li>
-					<li>
-						<Thing>VCE_Uramaki</Thing>
+						<Thing>VCE_Sushi_Fine</Thing>
 						<MinSkills>
 							<Cooking>16</Cooking>
 						</MinSkills>
@@ -28,16 +22,7 @@
 						</AmountsPerSkills>
 					</li>
 					<li>
-						<Thing>VCE_Nigiri</Thing>
-						<MinSkills>
-							<Cooking>16</Cooking>
-						</MinSkills>
-						<AmountsPerSkills>
-							<Cooking>7</Cooking>
-						</AmountsPerSkills>
-					</li>
-					<li>
-						<Thing>VCE_Temaki</Thing>
+						<Thing>VCE_Sushi_Lavish</Thing>
 						<MinSkills>
 							<Cooking>32</Cooking>
 						</MinSkills>
@@ -46,25 +31,7 @@
 						</AmountsPerSkills>
 					</li>
 					<li>
-						<Thing>VCE_Futomaki</Thing>
-						<MinSkills>
-							<Cooking>32</Cooking>
-						</MinSkills>
-						<AmountsPerSkills>
-							<Cooking>3.2</Cooking>
-						</AmountsPerSkills>
-					</li>
-					<li>
-						<Thing>VCE_Gunkanmaki</Thing>
-						<MinSkills>
-							<Cooking>64</Cooking>
-						</MinSkills>
-						<AmountsPerSkills>
-							<Cooking>1.6</Cooking>
-						</AmountsPerSkills>
-					</li>
-					<li>
-						<Thing>VCE_Oshizushi</Thing>
+						<Thing>VCE_Sushi_Gourmet</Thing>
 						<MinSkills>
 							<Cooking>64</Cooking>
 						</MinSkills>
